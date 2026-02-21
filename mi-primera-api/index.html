@@ -49,6 +49,7 @@
       font-family: 'Open Sans', sans-serif;
       color: var(--texto);
       background: var(--blanco);
+      overflow-x: hidden;
     }
 
     a {
@@ -212,7 +213,6 @@
       color: #fff;
       font-size: 0.85rem;
       font-weight: 600;
-      white-space: nowrap;
     }
 
     .btn-buscar {
@@ -755,6 +755,8 @@
     @media (max-width: 640px) {
       header {
         padding: 0 1rem;
+        flex-direction: row;
+        justify-content: space-between;
       }
 
       nav {
@@ -762,12 +764,34 @@
       }
 
       #clima-widget {
-        top: 80px;
-        right: 8px;
-        min-width: 100px;
+        position: static;
+        min-width: auto;
+        padding: 0.2rem 0.6rem;
+      }
+
+      .clima-info {
+        font-size: 0.7rem;
+      }
+
+      .clima-ciudad,
+      .clima-desc {
+        font-size: 0.55rem;
       }
 
       .buscador {
+        flex-direction: column;
+        width: 100%;
+        padding: 1rem;
+      }
+
+      .buscador select,
+      .buscador input,
+      .buscador .input-group {
+        flex: 1 1 auto;
+        width: 100%;
+      }
+
+      .buscador .input-group {
         flex-direction: column;
       }
 
